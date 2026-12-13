@@ -18,7 +18,7 @@ public class MiddleNode {
 		Node slow=head;
 		Node fast=head;
 		
-		while(fast!=null && fast.next!=null)
+		while(fast!=null && fast.next!=null) //FOR EVEN AND ODD LIST BOTH
 		{
 			slow=slow.next;
 			fast=fast.next.next;
