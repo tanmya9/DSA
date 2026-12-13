@@ -1,3 +1,5 @@
+//APPROACH IS TO FIRST FIND THE MIDDLE NODE, THEN REVERSE THE 2ND HALF FROM THE MIDDLE AND CHECK IF LEFT = RIGHT
+
 class Linkedlistpalindrome
 {
 	public static class Node
@@ -25,7 +27,9 @@ class Linkedlistpalindrome
 		newnode.next=head;
 		head=newnode;
 	}
-public Node findMid(Node head)
+	
+	//Find middle node
+	public Node findMid(Node head)
 	{
 		Node slow=head;
 		Node fast=head;
@@ -36,6 +40,9 @@ public Node findMid(Node head)
 		}
 		return slow;
 	}
+
+	//Reverse 2nd half of linkedlist
+	//Then check if palindrome or not
 	public Boolean palindrome()
 	{
 		Node mid=findMid(head);
@@ -63,6 +70,7 @@ public Node findMid(Node head)
 		}
 		return true;
 	}
+	
 	public void print()
 	{
 		if(head==null)
